@@ -1,11 +1,12 @@
 {
-  "repos": 3,
+  "repos": 4,
   "stars": 10,
   "followers": 10,
   "since": "2022",
   "langs": {
-    "Python": 261961,
-    "PowerShell": 15524,
+    "Python": 268153,
+    "JavaScript": 184719,
+    "PowerShell": 15614,
     "Jupyter Notebook": 1452
   }
 }
