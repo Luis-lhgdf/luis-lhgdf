@@ -4,10 +4,10 @@
   "followers": 10,
   "since": "2022",
   "langs": {
-    "JavaScript": 326146,
+    "JavaScript": 339434,
     "Python": 268153,
+    "HTML": 31134,
     "PowerShell": 15614,
-    "Shell": 3259,
     "Jupyter Notebook": 1452
   }
 }
